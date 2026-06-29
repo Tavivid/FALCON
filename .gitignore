@@ -1,0 +1,36 @@
+# build output
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pcd
+*.bag
+*.lvx
+data/
+dataset/
+logs/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs / data
+*.log
+
